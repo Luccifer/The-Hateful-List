@@ -1,10 +1,32 @@
 # The Hateful List
 
-[English](README.md) · [简体中文](README.zh.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md)
+[English](README.md) · [简体中文](README.zh.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Nederlands](README.nl.md) · [繁體中文](README.zh-Hant.md) · [Tiếng Việt](README.vi.md) · [Português (Brasil)](README.pt-BR.md) · [Bahasa Indonesia](README.id.md)
 
 **14.12.2026 — 20.12.2026 · 11139 entrées** · [Tableau CSV complet](list.csv) · [Télécharger le CSV](https://raw.githubusercontent.com/Luccifer/The-Hateful-List/main/list.csv)
 
 Cette liste recense les adresses IP et les réseaux bloqués localement à un moment quelconque du lundi au dimanche, heure de Moscou. Elle inclut les blocages levés en cours de semaine. Les rapports précédents sont dans l’historique Git.
+
+## Pays ou territoire (> 2%)
+
+Adresses IP individuelles hors plages CIDR · 11126 IP · [IP Geolocation by DB-IP](https://db-ip.com/) · 2026-12
+
+| Pays ou territoire | IP | Part |
+|---|---:|---:|
+| États-Unis (US) | 1705 | 15,32% |
+| Russie (RU) | 886 | 7,96% |
+| Chine continentale (CN) | 738 | 6,63% |
+| Inde (IN) | 630 | 5,66% |
+| Pays-Bas (NL) | 537 | 4,83% |
+| Allemagne (DE) | 437 | 3,93% |
+| Hong Kong (HK) | 427 | 3,84% |
+| Viêt Nam (VN) | 402 | 3,61% |
+| Brésil (BR) | 374 | 3,36% |
+| Indonésie (ID) | 369 | 3,32% |
+| Royaume-Uni (GB) | 312 | 2,80% |
+| Corée du Sud (KR) | 309 | 2,78% |
+| Singapour (SG) | 298 | 2,68% |
+| France (FR) | 257 | 2,31% |
+| Belgique (BE) | 252 | 2,26% |
 
 ## Rechercher une adresse
 

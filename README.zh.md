@@ -1,10 +1,32 @@
 # The Hateful List
 
-[English](README.md) · [简体中文](README.zh.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md)
+[English](README.md) · [简体中文](README.zh.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Nederlands](README.nl.md) · [繁體中文](README.zh-Hant.md) · [Tiếng Việt](README.vi.md) · [Português (Brasil)](README.pt-BR.md) · [Bahasa Indonesia](README.id.md)
 
 **14.12.2026 — 20.12.2026 · 11139 条记录** · [完整 CSV](list.csv) · [下载 CSV](https://raw.githubusercontent.com/Luccifer/The-Hateful-List/main/list.csv)
 
 本表列出周一至周日（莫斯科时间）期间曾被本地系统封禁的 IP 地址和网段，包括当周已解封的记录。往期数据可在 Git 历史中查看。
+
+## 国家或地区 (> 2%)
+
+仅统计单独的 IP 地址，不含 CIDR 网段 · 11126 IP · [IP Geolocation by DB-IP](https://db-ip.com/) · 2026-12
+
+| 国家或地区 | IP | 占比 |
+|---|---:|---:|
+| 美国 (US) | 1705 | 15.32% |
+| 俄罗斯 (RU) | 886 | 7.96% |
+| 中国大陆 (CN) | 738 | 6.63% |
+| 印度 (IN) | 630 | 5.66% |
+| 荷兰 (NL) | 537 | 4.83% |
+| 德国 (DE) | 437 | 3.93% |
+| 香港 (HK) | 427 | 3.84% |
+| 越南 (VN) | 402 | 3.61% |
+| 巴西 (BR) | 374 | 3.36% |
+| 印度尼西亚 (ID) | 369 | 3.32% |
+| 英国 (GB) | 312 | 2.80% |
+| 韩国 (KR) | 309 | 2.78% |
+| 新加坡 (SG) | 298 | 2.68% |
+| 法国 (FR) | 257 | 2.31% |
+| 比利时 (BE) | 252 | 2.26% |
 
 ## 查找地址
 

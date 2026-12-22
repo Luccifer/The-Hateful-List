@@ -1,10 +1,32 @@
 # The Hateful List
 
-[English](README.md) · [简体中文](README.zh.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md)
+[English](README.md) · [简体中文](README.zh.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Nederlands](README.nl.md) · [繁體中文](README.zh-Hant.md) · [Tiếng Việt](README.vi.md) · [Português (Brasil)](README.pt-BR.md) · [Bahasa Indonesia](README.id.md)
 
 **14.12.2026 — 20.12.2026 · 11139 Einträge** · [Vollständige CSV-Tabelle](list.csv) · [CSV herunterladen](https://raw.githubusercontent.com/Luccifer/The-Hateful-List/main/list.csv)
 
 Die Liste enthält IP-Adressen und Netze, die von Montag bis Sonntag nach Moskauer Zeit zeitweise oder durchgehend lokal gesperrt waren. Auch im Wochenverlauf aufgehobene Sperren sind enthalten. Frühere Berichte stehen im Git-Verlauf.
+
+## Land oder Gebiet (> 2%)
+
+Einzelne IP-Adressen ohne CIDR-Bereiche · 11126 IP · [IP Geolocation by DB-IP](https://db-ip.com/) · 2026-12
+
+| Land oder Gebiet | IP | Anteil |
+|---|---:|---:|
+| Vereinigte Staaten (US) | 1705 | 15,32% |
+| Russland (RU) | 886 | 7,96% |
+| China, Festland (CN) | 738 | 6,63% |
+| Indien (IN) | 630 | 5,66% |
+| Niederlande (NL) | 537 | 4,83% |
+| Deutschland (DE) | 437 | 3,93% |
+| Hongkong (HK) | 427 | 3,84% |
+| Vietnam (VN) | 402 | 3,61% |
+| Brasilien (BR) | 374 | 3,36% |
+| Indonesien (ID) | 369 | 3,32% |
+| Vereinigtes Königreich (GB) | 312 | 2,80% |
+| Südkorea (KR) | 309 | 2,78% |
+| Singapur (SG) | 298 | 2,68% |
+| Frankreich (FR) | 257 | 2,31% |
+| Belgien (BE) | 252 | 2,26% |
 
 ## Adresse suchen
 

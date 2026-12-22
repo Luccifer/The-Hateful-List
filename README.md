@@ -1,10 +1,32 @@
 # The Hateful List
 
-[English](README.md) · [简体中文](README.zh.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md)
+[English](README.md) · [简体中文](README.zh.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Nederlands](README.nl.md) · [繁體中文](README.zh-Hant.md) · [Tiếng Việt](README.vi.md) · [Português (Brasil)](README.pt-BR.md) · [Bahasa Indonesia](README.id.md)
 
 **14.12.2026 — 20.12.2026 · 11139 entries** · [Full CSV](list.csv) · [Download CSV](https://raw.githubusercontent.com/Luccifer/The-Hateful-List/main/list.csv)
 
 This list covers IP addresses and networks on our local blocklist at any time from Monday through Sunday (Moscow time), including blocks lifted during the week. Earlier reports are in the Git history.
+
+## Country or territory (> 2%)
+
+Individual IPs only, excluding CIDR ranges · 11126 IP · [IP Geolocation by DB-IP](https://db-ip.com/) · 2026-12
+
+| Country or territory | IP | Share |
+|---|---:|---:|
+| United States (US) | 1705 | 15.32% |
+| Russia (RU) | 886 | 7.96% |
+| China mainland (CN) | 738 | 6.63% |
+| India (IN) | 630 | 5.66% |
+| Netherlands (NL) | 537 | 4.83% |
+| Germany (DE) | 437 | 3.93% |
+| Hong Kong (HK) | 427 | 3.84% |
+| Vietnam (VN) | 402 | 3.61% |
+| Brazil (BR) | 374 | 3.36% |
+| Indonesia (ID) | 369 | 3.32% |
+| United Kingdom (GB) | 312 | 2.80% |
+| South Korea (KR) | 309 | 2.78% |
+| Singapore (SG) | 298 | 2.68% |
+| France (FR) | 257 | 2.31% |
+| Belgium (BE) | 252 | 2.26% |
 
 ## Find an address
 

@@ -1,10 +1,32 @@
 # The Hateful List
 
-[English](README.md) · [简体中文](README.zh.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md)
+[English](README.md) · [简体中文](README.zh.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Nederlands](README.nl.md) · [繁體中文](README.zh-Hant.md) · [Tiếng Việt](README.vi.md) · [Português (Brasil)](README.pt-BR.md) · [Bahasa Indonesia](README.id.md)
 
 **14.12.2026 — 20.12.2026 · 11139 件** · [CSV 全件表示](list.csv) · [CSV をダウンロード](https://raw.githubusercontent.com/Luccifer/The-Hateful-List/main/list.csv)
 
 月曜日から日曜日まで（モスクワ時間）の間に、一度でもローカルでブロックされた IP アドレスとネットワークの一覧です。週の途中で解除されたものも含みます。過去の一覧は Git の履歴から確認できます。
+
+## 国・地域 (> 2%)
+
+個別の IP アドレスのみ、CIDR 範囲を除く · 11126 IP · [IP Geolocation by DB-IP](https://db-ip.com/) · 2026-12
+
+| 国・地域 | IP | 割合 |
+|---|---:|---:|
+| アメリカ合衆国 (US) | 1705 | 15.32% |
+| ロシア (RU) | 886 | 7.96% |
+| 中国本土 (CN) | 738 | 6.63% |
+| インド (IN) | 630 | 5.66% |
+| オランダ (NL) | 537 | 4.83% |
+| ドイツ (DE) | 437 | 3.93% |
+| 香港 (HK) | 427 | 3.84% |
+| ベトナム (VN) | 402 | 3.61% |
+| ブラジル (BR) | 374 | 3.36% |
+| インドネシア (ID) | 369 | 3.32% |
+| イギリス (GB) | 312 | 2.80% |
+| 韓国 (KR) | 309 | 2.78% |
+| シンガポール (SG) | 298 | 2.68% |
+| フランス (FR) | 257 | 2.31% |
+| ベルギー (BE) | 252 | 2.26% |
 
 ## アドレスの検索
 

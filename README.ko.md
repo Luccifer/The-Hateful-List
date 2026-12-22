@@ -1,10 +1,32 @@
 # The Hateful List
 
-[English](README.md) · [简体中文](README.zh.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md)
+[English](README.md) · [简体中文](README.zh.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Nederlands](README.nl.md) · [繁體中文](README.zh-Hant.md) · [Tiếng Việt](README.vi.md) · [Português (Brasil)](README.pt-BR.md) · [Bahasa Indonesia](README.id.md)
 
 **14.12.2026 — 20.12.2026 · 11139 건** · [전체 CSV 표](list.csv) · [CSV 다운로드](https://raw.githubusercontent.com/Luccifer/The-Hateful-List/main/list.csv)
 
 월요일부터 일요일까지 모스크바 시간 기준으로 한 번이라도 로컬 차단 목록에 오른 IP 주소와 네트워크입니다. 주중에 차단이 해제된 항목도 포함합니다. 이전 목록은 Git 기록에서 확인할 수 있습니다.
+
+## 국가 또는 지역 (> 2%)
+
+CIDR 범위를 제외한 개별 IP 주소 · 11126 IP · [IP Geolocation by DB-IP](https://db-ip.com/) · 2026-12
+
+| 국가 또는 지역 | IP | 비율 |
+|---|---:|---:|
+| 미국 (US) | 1705 | 15.32% |
+| 러시아 (RU) | 886 | 7.96% |
+| 중국 본토 (CN) | 738 | 6.63% |
+| 인도 (IN) | 630 | 5.66% |
+| 네덜란드 (NL) | 537 | 4.83% |
+| 독일 (DE) | 437 | 3.93% |
+| 홍콩 (HK) | 427 | 3.84% |
+| 베트남 (VN) | 402 | 3.61% |
+| 브라질 (BR) | 374 | 3.36% |
+| 인도네시아 (ID) | 369 | 3.32% |
+| 영국 (GB) | 312 | 2.80% |
+| 대한민국 (KR) | 309 | 2.78% |
+| 싱가포르 (SG) | 298 | 2.68% |
+| 프랑스 (FR) | 257 | 2.31% |
+| 벨기에 (BE) | 252 | 2.26% |
 
 ## 주소 찾기
 

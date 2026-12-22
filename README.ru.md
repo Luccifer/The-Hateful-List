@@ -1,10 +1,32 @@
 # The Hateful List
 
-[English](README.md) · [简体中文](README.zh.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md)
+[English](README.md) · [简体中文](README.zh.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Nederlands](README.nl.md) · [繁體中文](README.zh-Hant.md) · [Tiếng Việt](README.vi.md) · [Português (Brasil)](README.pt-BR.md) · [Bahasa Indonesia](README.id.md)
 
 **14.12.2026 — 20.12.2026 · 11139 записей** · [Вся таблица CSV](list.csv) · [Скачать CSV](https://raw.githubusercontent.com/Luccifer/The-Hateful-List/main/list.csv)
 
 Список адресов и подсетей, которые хотя бы часть недели находились в локальном списке блокировок. Период с понедельника по воскресенье по московскому времени. Включены и снятые за неделю блокировки. Предыдущие выгрузки доступны в истории Git.
+
+## Страна или территория (> 2%)
+
+Только отдельные IP без подсетей CIDR · 11126 IP · [IP Geolocation by DB-IP](https://db-ip.com/) · 2026-12
+
+| Страна или территория | IP | Доля |
+|---|---:|---:|
+| Соединенные Штаты Америки (US) | 1705 | 15,32% |
+| Россия (RU) | 886 | 7,96% |
+| Китай континентальный (CN) | 738 | 6,63% |
+| Индия (IN) | 630 | 5,66% |
+| Нидерланды (NL) | 537 | 4,83% |
+| Германия (DE) | 437 | 3,93% |
+| Гонконг (HK) | 427 | 3,84% |
+| Вьетнам (VN) | 402 | 3,61% |
+| Бразилия (BR) | 374 | 3,36% |
+| Индонезия (ID) | 369 | 3,32% |
+| Великобритания (GB) | 312 | 2,80% |
+| Республика Корея (KR) | 309 | 2,78% |
+| Сингапур (SG) | 298 | 2,68% |
+| Франция (FR) | 257 | 2,31% |
+| Бельгия (BE) | 252 | 2,26% |
 
 ## Как найти адрес
 
