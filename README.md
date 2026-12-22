@@ -1,35 +1,37 @@
 # The Hateful List
 
-**14.12.2026 — 20.12.2026 · 11139 записей** · [Вся таблица CSV](list.csv) · [Скачать CSV](https://raw.githubusercontent.com/Luccifer/The-Hateful-List/main/list.csv)
+[English](README.md) · [简体中文](README.zh.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md)
 
-Список адресов и подсетей, которые хотя бы часть недели находились в локальном списке блокировок. Период с понедельника по воскресенье по московскому времени. Включены и снятые за неделю блокировки. Предыдущие выгрузки доступны в истории Git.
+**14.12.2026 — 20.12.2026 · 11139 entries** · [Full CSV](list.csv) · [Download CSV](https://raw.githubusercontent.com/Luccifer/The-Hateful-List/main/list.csv)
 
-## Как найти адрес
+This list covers IP addresses and networks on our local blocklist at any time from Monday through Sunday (Moscow time), including blocks lifted during the week. Earlier reports are in the Git history.
 
-Откройте таблицу по первому числу IPv4 и найдите полный адрес через Ctrl+F или ⌘F. Отдельно проверьте [подсети](tables/cidr.csv). Для /8 должно совпасть первое число адреса, для /16 — первые два.
+## Find an address
 
-## Коды причин
+Choose the table by the first IPv4 octet and search for the full address with Ctrl+F or ⌘F. Also check [CIDR ranges](tables/cidr.csv). Match the first octet for /8 and the first two for /16.
 
-| reason | Наиболее вероятное основание |
+## Reason codes
+
+| reason | Most likely reason |
 |---:|---|
-| 0 | Недостаточно данных |
-| 1 | Обращение к ловушке SSH |
-| 2 | Обращение к ловушке SMB |
-| 3 | Обращение к ловушке FTP |
-| 4 | Обращение к ловушке Telnet |
-| 5 | Обращение к ловушке RDP |
-| 6 | Запрос к веб-ловушке |
-| 7 | Временная автоматическая блокировка за повторные обращения, сервис не установлен |
-| 8 | Постоянная автоматическая блокировка за повторные обращения, сервис не установлен |
-| 9 | Ручное правило, в том числе для целой подсети |
+| 0 | Insufficient data |
+| 1 | SSH honeypot contact |
+| 2 | SMB honeypot contact |
+| 3 | FTP honeypot contact |
+| 4 | Telnet honeypot contact |
+| 5 | RDP honeypot contact |
+| 6 | Web honeypot contact |
+| 7 | Temporary automatic block after repeated contacts, service unknown |
+| 8 | Permanent automatic block after repeated contacts, service unknown |
+| 9 | Manual rule, possibly covering an entire network |
 
-Для каждого IP/CIDR выбран последний эпизод блокировки за период. Коды 1–6 показывают самый частый тип события с этого адреса за шесть минут перед обнаружением блокировки. Если события не сохранились или частоты совпали, указан тип блокировки. Опрос выполняется примерно раз в пять минут и может пропускать короткие эпизоды.
+Each IP/CIDR appears once, for its latest block in the period. Codes 1–6 identify the most frequent event type in the six minutes before we detected that block. If counts tie or events are missing, we report the block type. Polling roughly every five minutes can miss brief blocks.
 
-Адреса меняют владельцев и могут использоваться совместно. Запись не доказывает нарушение конкретным человеком. Правило для подсети не означает, что с каждого адреса были обращения. Не импортируйте список целиком в межсетевой экран.
+IPs can be shared or reassigned. An entry does not prove misconduct by any person. A network rule does not imply activity from every address. Do not import the entire list into a firewall.
 
-## Таблицы
+## Tables
 
-| Первое число IPv4 | Записей |
+| First IPv4 octet | Entries |
 |---|---:|
 | [0–7](tables/000.csv) | 266 |
 | [8–15](tables/008.csv) | 231 |
@@ -59,4 +61,4 @@
 | [200–207](tables/200.csv) | 310 |
 | [208–215](tables/208.csv) | 299 |
 | [216–223](tables/216.csv) | 248 |
-| [Подсети CIDR](tables/cidr.csv) | 13 |
+| [CIDR](tables/cidr.csv) | 13 |
